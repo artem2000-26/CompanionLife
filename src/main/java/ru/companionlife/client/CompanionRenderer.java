@@ -18,7 +18,8 @@ public class CompanionRenderer extends MobRenderer<CompanionEntity, PlayerModel<
         super(context, new PlayerModel<>(context.bakeLayer(ModelLayers.PLAYER), false), 0.35F);
     }
 
-    @Override public ResourceLocation getTextureLocation(CompanionEntity entity) {
+    @Override
+    public ResourceLocation getTextureLocation(CompanionEntity entity) {
         return entity.getCharacterId() == 0 ? ALICE : MIRA;
     }
 }
