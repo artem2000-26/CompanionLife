@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GSG",
+    "SDS",
+    "GSG"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "S": "minecraft:sunflower",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "companionlife:alice_charm",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "structures": [
+    { "structure": "companionlife:alice_house", "weight": 1 },
+    { "structure": "companionlife:mira_house", "weight": 1 }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 40,
+    "separation": 12,
+    "salt": 918273645,
+    "spread_type": "linear"
+  }
+}
