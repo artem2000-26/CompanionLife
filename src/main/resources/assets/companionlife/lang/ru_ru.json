@@ -2,5 +2,7 @@
   "itemGroup.companionlife": "Companion Life",
   "item.companionlife.alice_charm": "Амулет Алисы",
   "item.companionlife.mira_charm": "Амулет Миры",
+  "item.companionlife.alice_spawn_egg": "Яйцо призыва Алисы",
+  "item.companionlife.mira_spawn_egg": "Яйцо призыва Миры",
   "entity.companionlife.companion": "Компаньон"
 }
